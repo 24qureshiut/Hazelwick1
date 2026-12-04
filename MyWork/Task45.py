@@ -1,7 +1,7 @@
 import random
 num = random.randint(1,100)
 
-for count in range(10):
+for count in range(1,10):
     guess = int(input("Enter Your Guess: "))
     if guess > num:
         print("Too High")
