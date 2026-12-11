@@ -12,4 +12,4 @@ for question in range(1,11):
     else:
         print("Incorrect, It Was", n3)
 
-print("Your Score Is", score,"/10")
+print("Your Score Is",score,"/10")
